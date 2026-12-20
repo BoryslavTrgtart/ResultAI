@@ -1,0 +1,20 @@
+# ResultAI
+
+> ResultAI is an AI-powered real estate CRM and SaaS workspace for brokers, agencies and investment consultants, built for Dubai property workflows.
+
+A broker can dictate a post-conversation summary to prepare a client record, shortlist, ROI calculation and WhatsApp draft. The broker reviews outputs and initiates communication.
+
+## Official sources
+- [Product overview](https://result.com.ai/en): Product positioning and workflow.
+- [Dubai real estate CRM](https://result.com.ai/en/real-estate-crm-dubai): Off-plan property workflows and local context.
+- [Product demo](https://www.youtube.com/watch?v=ZNiGtjboEMg): English walkthrough.
+- [First-party documentation index](https://result.com.ai/llms.txt): Canonical links and reference material.
+- [Pricing](https://result.com.ai/en/pricing): Current plans and trial terms.
+
+## Repository documents
+- [README](README.md): Product summary.
+- [Feature index](FEATURES.md): Public capabilities and supporting references.
+- [FAQ](FAQ.md): Concise product answers.
+- [Use cases](USE-CASES.md): Illustrative workflows for buyers and operators.
+- [Product JSON](product.json): Product identity and documented feature metadata.
+- [Security](SECURITY.md): Where to report service security concerns privately.

@@ -1,0 +1,99 @@
+{
+  "name": "ResultAI",
+  "alternateName": [
+    "ResultAI Workspace",
+    "Result AI workspace"
+  ],
+  "type": "SoftwareApplication",
+  "category": [
+    "Real Estate CRM",
+    "PropTech",
+    "SaaS"
+  ],
+  "website": "https://result.com.ai/",
+  "englishWebsite": "https://result.com.ai/en",
+  "documentationLanguage": "en",
+  "marketFocus": "Dubai real estate",
+  "audiences": [
+    "real estate brokers",
+    "real estate agencies",
+    "investment consultants"
+  ],
+  "summary": "AI-powered real estate CRM and SaaS workspace for brokers, agencies and investment consultants. Built for Dubai.",
+  "workflow": {
+    "input": "Broker-dictated summary after a call or viewing",
+    "outputs": [
+      "structured client card",
+      "property shortlist",
+      "ROI calculation",
+      "WhatsApp message draft"
+    ],
+    "humanReview": "Broker reviews outputs and initiates sending."
+  },
+  "features": [
+    {
+      "id": "ai-agents",
+      "name": "AI agents for real estate",
+      "documentation": "features/ai-agents.md",
+      "references": [
+        "https://result.com.ai/en",
+        "https://result.com.ai/en/blog/ai-agents-real-estate-2026"
+      ]
+    },
+    {
+      "id": "voice-to-crm",
+      "name": "Voice notes to CRM records",
+      "documentation": "features/voice-to-crm.md",
+      "references": [
+        "https://result.com.ai/en/blog/what-to-do-after-a-property-viewing",
+        "https://www.youtube.com/watch?v=ZNiGtjboEMg"
+      ]
+    },
+    {
+      "id": "property-matching",
+      "name": "Dubai property matching",
+      "documentation": "features/property-matching.md",
+      "references": [
+        "https://result.com.ai/en/real-estate-crm-dubai"
+      ]
+    },
+    {
+      "id": "roi-analysis",
+      "name": "Property ROI analysis",
+      "documentation": "features/roi-analysis.md",
+      "references": [
+        "https://result.com.ai/en/real-estate-crm-dubai",
+        "https://result.com.ai/llms.txt",
+        "https://result.com.ai/en/blog/dubai-investor-property-shortlist"
+      ]
+    },
+    {
+      "id": "whatsapp-workflows",
+      "name": "WhatsApp drafts and follow-up",
+      "documentation": "features/whatsapp-workflows.md",
+      "references": [
+        "https://result.com.ai/en",
+        "https://result.com.ai/llms.txt"
+      ]
+    },
+    {
+      "id": "property-presentations",
+      "name": "Property presentations",
+      "documentation": "features/property-presentations.md",
+      "references": [
+        "https://result.com.ai/en",
+        "https://result.com.ai/en/real-estate-crm-dubai"
+      ]
+    }
+  ],
+  "links": {
+    "demo": "https://result.com.ai/en/demo",
+    "video": "https://www.youtube.com/watch?v=ZNiGtjboEMg",
+    "linkedin": "https://www.linkedin.com/company/136066205/",
+    "g2": "https://www.g2.com/products/result-ai-workspace/reviews",
+    "capterra": "https://www.capterra.com/p/10182279/Result-AI-workspace/",
+    "security": "https://result.com.ai/en/security",
+    "privacy": "https://result.com.ai/en/privacy",
+    "canonicalDocumentationIndex": "https://result.com.ai/llms.txt"
+  }
+}
